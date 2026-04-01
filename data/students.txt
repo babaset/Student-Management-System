@@ -1,0 +1,6 @@
+S001,Muhammad Aiman,aiman@student.edu,pass123,Student,Bachelor of IT,2023,3.5,CRS001;CRS002
+S002,Siti Hajar,hajar@student.edu,pass123,Student,Bachelor of CS,2023,4.0,CRS001;CRS003
+S003,Raj Kumar,raj@student.edu,pass123,Student,Bachelor of IT,2022,2.3,CRS002;CRS003
+S004,zakarya,zaza55@gmail.com,123456789Zz,Student,BIT,2026,4.0,CRS003
+S005,mm,mm@,122,Student,Ai,2026,3.0,CRS004
+S006,abobaker,abo@gmail.com,123456789,Student,BCSSE,2025,0.0,

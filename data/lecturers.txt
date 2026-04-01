@@ -1,0 +1,3 @@
+L001,Dr. Ahmad Faris,ahmad@lms.edu,lect123,Lecturer,Computer Science,Software Engineering,CRS001;CRS003
+L002,Dr. Nurul Ain,nurul@lms.edu,lect123,Lecturer,Information Technology,Database Systems,CRS002
+L003,Anas,ans@gmail.com,123456,Lecturer,BIT,Ai,CRS004

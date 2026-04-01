@@ -1,0 +1,4 @@
+CRS001,Object Oriented Programming,Learn Java OOP principles,3,L001,S001;S002
+CRS002,Database Management,SQL and database design,3,L002,S001;S003
+CRS003,Data Structures,Arrays| lists| trees,3,L001,S002;S003;S004
+CRS004,computer,ad,3,L003,S005
